@@ -1,5 +1,7 @@
-import heroImg from '../../assets/hero.png';
-import FundingComponent from '../../components/FundingComponent';
+import { useEffect, useRef } from 'react';
+import heroImg from '../../assets/images/hero.png';
+import '../../assets/motions/moadream-confetti.js';
+import FundingCard from '../../components/FundingCard.jsx';
 import './Home.css';
 
 const fundings = [
@@ -29,13 +31,23 @@ const wishes = [
 ];
 
 export default function Home() {
-    //
+    const heroRef = useRef(null);
+
+    useEffect(() => {
+        const hero = heroRef.current;
+        if (!hero || !window.MoadreamConfetti) return undefined;
+
+        window.MoadreamConfetti.play(hero);
+        return () => hero.__moadreamConfetti?.stop();
+    }, []);
 
     return (
         <main className="content-scroll">
-            <section className="hero">
+            <section className="hero" ref={heroRef}>
                 <div className="text">
-                    <div className="div">친구에게 줄 선물, 함께 준비해요</div>
+                    <div className="div">
+                        <p>친구에게 줄 선물, 함께 준비해요</p>
+                    </div>
                     <div className="spacer" />
                     <a className="actions-button" href="#fundings">
                         <span className="label">펀딩 열기</span>
@@ -54,7 +66,7 @@ export default function Home() {
                     </a>
                 </div>
                 {fundings.map((funding) => (
-                    <FundingComponent key={funding.title} {...funding} />
+                    <FundingCard key={funding.title} {...funding} />
                 ))}
             </section>
 
