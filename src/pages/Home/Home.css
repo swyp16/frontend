@@ -1,0 +1,569 @@
+.content-scroll,
+.content-scroll * {
+    box-sizing: border-box;
+}
+.content-scroll {
+    background: var(--color-white, #ffffff);
+    padding: 20px 16px 20px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: 744px;
+    position: relative;
+    overflow-y: auto;
+}
+.hero {
+    background: var(--color-primary, #5b3df5);
+    border-radius: 24px;
+    padding: 24px 8px 24px 24px;
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: center;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+.div {
+    color: var(--color-white, #ffffff);
+    text-align: left;
+    font-family: var(--heading-h2-font-family, 'Pretendard-Bold', sans-serif);
+    font-size: var(--heading-h2-font-size, 24px);
+    line-height: var(--heading-h2-line-height, 140%);
+    font-weight: var(--heading-h2-font-weight, 700);
+    position: relative;
+    width: 174px;
+}
+.spacer {
+    flex-shrink: 0;
+    width: 4px;
+    height: 8px;
+    position: relative;
+    overflow: hidden;
+}
+.actions-button {
+    background: var(--color-white, #ffffff);
+    border-radius: var(--radius-full, 999px);
+    padding: 0px 18px 0px 18px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    height: 40px;
+    position: relative;
+}
+.label {
+    color: var(--color-primary, #5b3df5);
+    text-align: left;
+    font-family: 'NotoSansKr-Regular', sans-serif;
+    font-size: 14px;
+    line-height: 140%;
+    font-weight: 400;
+    position: relative;
+}
+.brand-mogu {
+    flex-shrink: 0;
+    width: 136px;
+    height: 136px;
+    position: relative;
+}
+.image {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: 0%;
+    left: 0%;
+    bottom: 0%;
+    top: 0%;
+    object-fit: cover;
+}
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: center;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.div2 {
+    color: var(--color-text-primary, #1f2340);
+    text-align: left;
+    font-family: var(--title-default-font-family, 'Pretendard-SemiBold', sans-serif);
+    font-size: var(--title-default-font-size, 18px);
+    line-height: var(--title-default-line-height, 140%);
+    font-weight: var(--title-default-font-weight, 600);
+    position: relative;
+    flex: 1;
+}
+.div3 {
+    color: var(--color-text-secondary, #6b6f85);
+    text-align: left;
+    font-family: var(--label-small-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-small-font-size, 12px);
+    line-height: var(--label-small-line-height, 140%);
+    font-weight: var(--label-small-font-weight, 500);
+    position: relative;
+}
+.funding-card {
+    background: var(--color-white, #ffffff);
+    border-radius: 16px;
+    border-style: solid;
+    border-color: var(--color-border, #ddd8f3);
+    border-width: 1px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.row2 {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.box {
+    background: var(--color-background-lilac, #f8f5ff);
+    border-radius: 14px;
+    padding: 8px;
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    width: 64px;
+    position: relative;
+}
+.image-mogu-image-png {
+    background: var(--color-primary-light, #eee9ff);
+    border-radius: 12px;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    position: relative;
+}
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+.meta {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.d-day {
+    background: var(--color-primary, #5b3df5);
+    border-radius: 999px;
+    padding: 2px 8px 2px 8px;
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.d-4 {
+    color: var(--color-white, #ffffff);
+    text-align: left;
+    font-family: var(--label-small-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-small-font-size, 12px);
+    line-height: var(--label-small-line-height, 140%);
+    font-weight: var(--label-small-font-weight, 500);
+    position: relative;
+}
+.div4 {
+    color: var(--color-text-primary, #1f2340);
+    text-align: left;
+    font-family: var(--label-large-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-large-font-size, 16px);
+    line-height: var(--label-large-line-height, 140%);
+    font-weight: var(--label-large-font-weight, 500);
+    position: relative;
+    align-self: stretch;
+}
+._87-000-189-000 {
+    color: var(--color-text-secondary, #6b6f85);
+    text-align: left;
+    font-family: var(--body-small-font-family, 'Pretendard-Regular', sans-serif);
+    font-size: var(--body-small-font-size, 14px);
+    line-height: var(--body-small-line-height, 150%);
+    font-weight: var(--body-small-font-weight, 400);
+    position: relative;
+    align-self: stretch;
+}
+.icon-chevron-right {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    position: relative;
+    overflow: visible;
+}
+.progress {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.track {
+    background: var(--color-background-lilac, #f8f5ff);
+    border-radius: 3px;
+    flex: 1;
+    height: 6px;
+    position: relative;
+    overflow: hidden;
+}
+.bar {
+    background: var(--color-primary, #5b3df5);
+    border-radius: 3px;
+    width: 135px;
+    height: 6px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+.footer {
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: center;
+    justify-content: flex-end;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+._46 {
+    color: var(--color-primary, #5b3df5);
+    text-align: left;
+    font-family: var(--label-small-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-small-font-size, 12px);
+    line-height: var(--label-small-line-height, 140%);
+    font-weight: var(--label-small-font-weight, 500);
+    position: relative;
+}
+.d-day2 {
+    background: var(--color-primary-light, #eee9ff);
+    border-radius: 999px;
+    padding: 2px 8px 2px 8px;
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.d-8 {
+    color: var(--color-primary, #5b3df5);
+    text-align: left;
+    font-family: var(--label-small-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-small-font-size, 12px);
+    line-height: var(--label-small-line-height, 140%);
+    font-weight: var(--label-small-font-weight, 500);
+    position: relative;
+}
+.div5 {
+    color: var(--color-text-secondary, #000000);
+    text-align: left;
+    font-family: var(--label-small-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-small-font-size, 12px);
+    line-height: var(--label-small-line-height, 140%);
+    font-weight: var(--label-small-font-weight, 500);
+    position: relative;
+}
+._86-000-120-000 {
+    color: var(--color-text-secondary, #6b6f85);
+    text-align: left;
+    font-family: var(--body-small-font-family, 'Pretendard-Regular', sans-serif);
+    font-size: var(--body-small-font-size, 14px);
+    line-height: var(--body-small-line-height, 150%);
+    font-weight: var(--body-small-font-weight, 400);
+    position: relative;
+    align-self: stretch;
+}
+.icon-chevron-right2 {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    position: relative;
+    overflow: visible;
+}
+.bar2 {
+    background: var(--color-primary, #5b3df5);
+    border-radius: 3px;
+    width: 208.74px;
+    height: 6px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+._71 {
+    color: var(--color-primary, #5b3df5);
+    text-align: left;
+    font-family: var(--label-small-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-small-font-size, 12px);
+    line-height: var(--label-small-line-height, 140%);
+    font-weight: var(--label-small-font-weight, 500);
+    position: relative;
+}
+.row3 {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+.wish-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+.div6 {
+    background: var(--color-background-lilac, #f8f5ff);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    flex-shrink: 0;
+    height: 102.67px;
+    position: relative;
+    overflow: hidden;
+}
+.icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    position: relative;
+    overflow: visible;
+}
+.div7 {
+    color: var(--color-text-primary, #1f2340);
+    text-align: left;
+    font-family: var(--caption-default-font-family, 'Pretendard-Regular', sans-serif);
+    font-size: var(--caption-default-font-size, 12px);
+    line-height: var(--caption-default-line-height, 140%);
+    font-weight: var(--caption-default-font-weight, 400);
+    position: relative;
+    align-self: stretch;
+}
+._389-000 {
+    color: var(--color-text-primary, #1f2340);
+    text-align: left;
+    font-family: var(--label-medium-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-medium-font-size, 14px);
+    line-height: var(--label-medium-line-height, 140%);
+    font-weight: var(--label-medium-font-weight, 500);
+    position: relative;
+    align-self: stretch;
+}
+.div8 {
+    background: var(--color-background-lilac, #f8f5ff);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    flex-shrink: 0;
+    height: 100px;
+    position: relative;
+    overflow: hidden;
+}
+.icon2 {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    position: relative;
+    overflow: visible;
+}
+._68-000 {
+    color: var(--color-text-primary, #1f2340);
+    text-align: left;
+    font-family: var(--label-medium-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-medium-font-size, 14px);
+    line-height: var(--label-medium-line-height, 140%);
+    font-weight: var(--label-medium-font-weight, 500);
+    position: relative;
+    align-self: stretch;
+}
+.icon3 {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    position: relative;
+    overflow: visible;
+}
+._149-000 {
+    color: var(--color-text-primary, #1f2340);
+    text-align: left;
+    font-family: var(--label-medium-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-medium-font-size, 14px);
+    line-height: var(--label-medium-line-height, 140%);
+    font-weight: var(--label-medium-font-weight, 500);
+    position: relative;
+    align-self: stretch;
+}
+.footer2 {
+    padding: 0px 0px 5px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+}
+.box2 {
+    background: var(--color-primary-light, #eee9ff);
+    align-self: stretch;
+    flex-shrink: 0;
+    height: 1px;
+    position: relative;
+}
+.group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+}
+.row4 {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+}
+.div9 {
+    color: var(--color-text-secondary, #6b6f85);
+    text-align: left;
+    font-family: var(--caption-default-font-family, 'Pretendard-Regular', sans-serif);
+    font-size: var(--caption-default-font-size, 12px);
+    line-height: var(--caption-default-line-height, 140%);
+    font-weight: var(--caption-default-font-weight, 400);
+    position: relative;
+}
+.div10 {
+    color: var(--color-text-primary, #1f2340);
+    text-align: left;
+    font-family: var(--label-small-font-family, 'Pretendard-Medium', sans-serif);
+    font-size: var(--label-small-font-size, 12px);
+    line-height: var(--label-small-line-height, 140%);
+    font-weight: var(--label-small-font-weight, 500);
+    position: relative;
+}
+.moadream {
+    color: var(--color-text-secondary, #6b6f85);
+    text-align: left;
+    font-family: var(--caption-default-font-family, 'Pretendard-Regular', sans-serif);
+    font-size: var(--caption-default-font-size, 12px);
+    line-height: var(--caption-default-line-height, 140%);
+    font-weight: var(--caption-default-font-weight, 400);
+    position: relative;
+    align-self: stretch;
+}
+
+/* React components and small-screen adjustments for the Figma layout. */
+.hero { background: var(--color-primary, #5b3df5); }
+.hero .div { color: var(--color-white, #fff); }
+.home-section-title { margin: 0; }
+.row a, .actions-button { text-decoration: none; }
+.row .div2 { margin: 0; }
+.funding-card .div3, .funding-card .div5 { color: var(--color-text-secondary, #6b6f85); }
+.funding-amount { color: var(--color-text-secondary, #6b6f85); font-family: 'Pretendard-Regular', 'Noto Sans KR', sans-serif; font-size: 14px; line-height: 1.5; }
+.funding-chevron { flex: 0 0 24px; color: var(--color-text-secondary, #6b6f85); font-size: 27px; line-height: 1; text-align: center; }
+.funding-percent { color: var(--color-primary, #5b3df5); font-family: 'Noto Sans KR', sans-serif; font-size: 12px; line-height: 1.4; }
+.wish-art { background: var(--color-background-lilac, #f8f5ff); border-radius: 12px; display: grid; place-items: center; align-self: stretch; height: 102px; overflow: hidden; }
+.wish-art span { font-size: 30px; }
+.wish-art-1 { background: #fff6ed; }
+.wish-art-2 { background: #eff5ed; }
+.wish-price { align-self: stretch; color: var(--color-text-primary, #1f2340); font-family: 'Noto Sans KR', sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4; }
+.footer2 a { text-decoration: none; }
+.content-scroll { width: min(100%, 480px); margin: 0 auto; }
+
+@media (max-width: 380px) {
+    .content-scroll { padding-right: 12px; padding-left: 12px; }
+    .row3 { gap: 7px; }
+    .div7 { font-size: 11px; }
+    .wish-price { font-size: 12px; }
+    .row4 { gap: 9px; }
+}
