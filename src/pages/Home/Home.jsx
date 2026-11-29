@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import heroImg from '../../assets/images/hero.png';
 import '../../assets/motions/moadream-confetti.js';
+import '../../assets/motions/moadream-motion.js';
 import FundingCard from '../../components/FundingCard.jsx';
 import './Home.css';
 
@@ -32,19 +33,26 @@ const wishes = [
 
 export default function Home() {
     const heroRef = useRef(null);
+    const textRef = useRef(null);
+    const moguRef = useRef(null);
 
     useEffect(() => {
         const hero = heroRef.current;
-        if (!hero || !window.MoadreamConfetti) return undefined;
+        const text = textRef.current;
+        const mogu = moguRef.current;
+        if (!hero || !text || !mogu || !window.MoadreamMotion) return undefined;
 
-        window.MoadreamConfetti.play(hero);
-        return () => hero.__moadreamConfetti?.stop();
+        const animation = window.MoadreamMotion.screens.home({ text, mogu, hero });
+        return () => {
+            animation.stop();
+            hero.__moadreamConfetti?.stop();
+        };
     }, []);
 
     return (
         <main className="content-scroll">
             <section className="hero" ref={heroRef}>
-                <div className="text">
+                <div className="text" ref={textRef}>
                     <div className="div">
                         <p>친구에게 줄 선물, 함께 준비해요</p>
                     </div>
@@ -53,7 +61,7 @@ export default function Home() {
                         <span className="label">펀딩 열기</span>
                     </a>
                 </div>
-                <div className="brand-mogu">
+                <div className="brand-mogu" ref={moguRef}>
                     <img className="image" src={heroImg} alt="모아드림 선물 캐릭터" />
                 </div>
             </section>
